@@ -9,3 +9,13 @@
     - Le nom de l'archive (achivesBaseName) : `<ModPackageName>`
     - Toutes les apparitions de `examplemod` par `<ModPackageName>`
     - Les mappings utilisés
+  - Le nom et le package de la classe de base
+  - Dans le fichier *src/main/resources/META-INF/mods.toml* :
+    - Le nom du mod (modid)
+    - La version du mod
+    - Le nom à l'affichage (displayName)
+    - Le logo du mod
+    - Les *credits*
+    - Le nom de l'auteur du mod
+    - La description du mod
+    - Les potentielles dépendances
